@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مترجم ALAD</string>
+    <string name="app_name_full">مترجم ALAD</string>
+    <string name="system_status">حالة النظام</string>
+    <string name="status_connected">الترجمة المباشرة تعمل</string>
+    <string name="status_disconnected">جاهز / غير متصل</string>
+    <string name="target_dubbing_language">لغة الترجمة</string>
+    <string name="select_language">اختيار اللغة</string>
+    <string name="no_results_found">لا توجد نتائج</string>
+    <string name="floating_widget">النافذة العائمة</string>
+    <string name="enable_overlay">فعّل الظهور فوق التطبيقات للتحكم</string>
+    <string name="grant_permission_widget">امنح إذن النافذة العائمة</string>
+    <string name="btn_stop">إيقاف الترجمة</string>
+    <string name="btn_start">بدء الترجمة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="gemini_api_key">مفتاح Gemini API</string>
+    <string name="dubbing_volume">مستوى صوت الدبلجة: %1$d%%</string>
+    <string name="original_volume">صوت الفيديو الأصلي: %1$d%%</string>
+    <string name="volume_description">تحكم بصوت الدبلجة والصوت الأصلي بشكل مستقل.</string>
+    <string name="save_settings">حفظ الإعدادات</string>
+    <string name="settings_saved">تم حفظ الإعدادات</string>
+    <string name="hide">إخفاء</string>
+    <string name="show">إظهار</string>
+    <string name="get_api_key">الحصول على مفتاح Gemini</string>
+    <string name="api_key_guide">تحتاج إلى مفتاح Gemini API لتشغيل الترجمة المباشرة.</string>
+    <string name="help_title">طريقة الاستخدام</string>
+    <string name="help_content">1. افتح الإعدادات وأدخل مفتاح Gemini API.
+2. اختر العربية الفصحى أو اللهجة العراقية.
+3. اضبط مستوى صوت الدبلجة والصوت الأصلي.
+4. اضغط بدء الترجمة واسمح بالتقاط صوت النظام.
+5. يمكنك استخدام النافذة العائمة للتحكم أثناء فتح التطبيقات الأخرى.</string>
+    <string name="close">إغلاق</string>
+    <string name="voice_persona">صوت الدبلجة</string>
+    <string name="voice_persona_desc">صوت نسائي ثابت للدبلجة المباشرة</string>
+    <string name="voice_puck">Puck</string>
+    <string name="voice_charon">Charon</string>
+    <string name="voice_aoede">Aoede</string>
+    <string name="voice_fenrir">Fenrir</string>
+    <string name="voice_kore">Kore — صوت نسائي هادئ</string>
+    <string name="dubbing_mode">وضع الدبلجة</string>
+    <string name="mode_hybrid">الصوت والترجمة النصية</string>
+    <string name="mode_audio_only">الصوت فقط</string>
+    <string name="mode_subtitle_only">الترجمة النصية فقط</string>
+    <string name="live_subtitles">الترجمة المباشرة</string>
+    <string name="subtitles_preview">نص الترجمة المباشرة</string>
+    <string name="subtitles_waiting">بانتظار الكلام...</string>
+    <string name="copy_subtitles">نسخ الترجمة</string>
+    <string name="subtitles_copied">تم نسخ الترجمة</string>
+    <string name="audio_mixer">خلط الصوت</string>
+    <string name="dubbed_voice_volume">صوت الدبلجة</string>
+    <string name="original_media_volume">صوت المحتوى الأصلي</string>
+    <string name="target_dialect">أسلوب العربية</string>
+    <string name="select_dialect">اختيار اللهجة</string>
+    <string name="standard_dialect">الفصحى</string>
+    <string name="dialect_fusha">العربية الفصحى</string>
+    <string name="dialect_iraqi">اللهجة العراقية</string>
+    <string name="dual_subtitles">ترجمة نصية بلغتين</string>
+    <string name="dual_subtitles_desc">عرض الكلام الأصلي فوق الترجمة</string>
+    <string name="mute_dubbing">كتم صوت الدبلجة</string>
+    <string name="mute_original">كتم الصوت الأصلي</string>
+</resources>
